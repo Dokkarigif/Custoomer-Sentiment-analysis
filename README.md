@@ -1,2 +1,2 @@
-# Custoomer-Sentiment-analysis
+# Customer-Sentiment-analysis
 Analysed customer sentiment  using NLP
